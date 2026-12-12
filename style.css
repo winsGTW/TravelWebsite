@@ -72,18 +72,6 @@ body {
    align-items: right;
 }
 
-.tab0 {
-   background-image: linear-gradient(to right bottom, rgb(242, 230, 255), rgb(248, 250, 251));
-
-
-   width: 1000px;
-   padding: 50px;
-   margin: 20px;
-   border-radius: 30px;  
-   display: flex;
-   flex-direction: column;
-}
-
 .tab1 {
    background-image: linear-gradient(to right bottom, rgb(255, 255, 255), rgb(248, 250, 251));
 
@@ -97,7 +85,7 @@ body {
    flex-direction: column;
 }
 
-.tab {
+/* .tab {
    background-image: linear-gradient(to right bottom, rgb(253, 255, 255), rgb(251, 253, 253));
 
 
@@ -108,7 +96,7 @@ body {
    border-radius: 30px;  
    display: flex;
    flex-direction: column;
-}
+} */
 
 h4.explanation {
    font-size: 20px;
@@ -299,11 +287,11 @@ h4 {
 
    width: 210px;
    height: 700px;
-   padding: 50px;
-   margin: 20px;
-   border-radius: 30px;  
+   padding: 40px;
+   margin: 10px;
+   border-radius: 20px;  
    display: flex;
-   flex-direction: column;
+   flex-direction: row;
 
 }
 
@@ -420,12 +408,146 @@ h4 {
 
 
 
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f7f7;
+    padding: 30px;
+}
+
+/* Container */
+.ticket-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Card */
+.ticket-card {
+    display: flex;
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 20px;
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* Image */
+.ticket-image {
+    width: 27%;
+    flex-shrink: 0;
+}
+
+.ticket-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Information */
+.ticket-info {
+    flex: 1;
+}
+
+.rating {
+    color: #b34b67;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.ticket-info h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.ticket-info p {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.ticket-info ul {
+    padding-left: 20px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.ticket-info a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #b34b67;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Price */
+.ticket-price {
+    width: 220px;
+    flex-shrink: 0;
+    padding: 10px;
+}
+
+.ticket-price p {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.ticket-price h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.ticket-price button {
+    width: 100%;
+    padding: 14px;
+    background-color: #6554d9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.ticket-price button:hover {
+    background-color: #4938b5;
+}
+
+/* Responsive */
+@media (max-width: 750px) {
+    .ticket-card {
+        flex-direction: column;
+    }
+
+    .ticket-image {
+        width: 100%;
+    }
+
+    .ticket-image img {
+        height: 220px;
+    }
+
+    .ticket-price {
+        width: 100%;
+    }
+}
+
+
 *{
    font-family: 'Dancing Script', cursive;
 }
 
-@media (max-width: 900px) {
+/* @media (max-width: 900px) {
    * {
       font-size: 2.5vw;
    }
-}
+} */
